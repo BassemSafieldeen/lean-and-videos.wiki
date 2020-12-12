@@ -1,0 +1,1 @@
+Variables such as video volume, playback speed, playback start time, and [others](https://developers.google.com/youtube/iframe_api_reference#Playback_controls), can be made to depend on the state of the Lean proof.
