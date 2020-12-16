@@ -1,0 +1,1 @@
+Each level consists of a timestamp and the text of a theorem to prove. Each level is a json object in a json file.
