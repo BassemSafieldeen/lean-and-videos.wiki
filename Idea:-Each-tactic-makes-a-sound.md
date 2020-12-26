@@ -1,0 +1,1 @@
+When a proof is complete, go over the proof and highlight the tactics and play a different sound for each tactic.
